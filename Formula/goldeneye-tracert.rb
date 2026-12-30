@@ -1,15 +1,15 @@
 class GoldeneyeTracert < Formula
   desc "Traceroute visualized as a GoldenEye satellite uplink terminal"
   homepage "https://github.com/LarssonOskar/goldeneye-tracert"
-  url "https://github.com/LarssonOskar/goldeneye-tracert/releases/download/v0.8.0/goldeneye-tracert-0.8.0.tar.gz"
-  sha256 "01ed8cc2ba04f24b80727e28324b1b1df82b386a549020c8457b03b28e97e01f"
+  url "https://github.com/LarssonOskar/goldeneye-tracert/releases/download/v0.8.1/goldeneye-tracert-0.8.1.tar.gz"
+  sha256 "8d659e20fc21dace956721c08daf9aa2bae1293c023f1c40298814aa1fc4a0a2"
   license "MIT"
   head "https://github.com/LarssonOskar/goldeneye-tracert.git", branch: "main"
 
   on_macos do
     on_arm do
-      url "https://github.com/LarssonOskar/goldeneye-tracert/releases/download/v0.8.0/goldeneye-tracert-0.8.0-macos-arm64.tar.gz"
-      sha256 "cb41399ec38d197e9f14a4defe992e6fea21e9b84ff2a7a1b8b6b6d7409eb13f"
+      url "https://github.com/LarssonOskar/goldeneye-tracert/releases/download/v0.8.1/goldeneye-tracert-0.8.1-macos-arm64.tar.gz"
+      sha256 "e66ccab598d28095dcb9e92e68fe95fabab8094610ad5220425188fad0d615a0"
     end
 
     on_intel do
