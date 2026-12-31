@@ -13,9 +13,8 @@ brew trust LarssonOskar/goldeneye
 brew install goldeneye-tracert
 ```
 
-On macOS Apple Silicon the formula installs the native Blood binary, with no
-Node.js runtime dependency. On Intel macOS and Linux it installs the
-TypeScript reference build and depends on Node.js.
+The formula installs the native Blood binary on macOS (Apple Silicon and
+Intel) and Linux (x86-64 and arm64), with no Node.js runtime dependency.
 
 Then run:
 
@@ -42,10 +41,8 @@ brew upgrade goldeneye-tracert
 
 ## Development
 
-Install the current `main` branch (TypeScript reference build, requires Node.js):
-
-```sh
-brew install --HEAD LarssonOskar/goldeneye/goldeneye-tracert
-```
+Release builds are produced by the `Blood builds` GitHub Actions workflow in
+`LarssonOskar/goldeneye-tracert`. For local development, use the curl installer
+or build from source as described in the main README.
 
 The formula lives in [`Formula/goldeneye-tracert.rb`](Formula/goldeneye-tracert.rb).
