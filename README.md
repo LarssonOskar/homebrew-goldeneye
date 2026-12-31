@@ -24,6 +24,15 @@ goldeneye-tracert --demo
 goldeneye-tracert 8.8.8.8
 ```
 
+## Alternative install without Homebrew
+
+macOS Apple Silicon users can install the latest native binary with the
+checksummed curl installer:
+
+```sh
+curl -fsSL https://github.com/LarssonOskar/goldeneye-tracert/releases/latest/download/install.sh | sh
+```
+
 ## Upgrade
 
 ```sh
