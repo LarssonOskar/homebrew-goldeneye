@@ -1,27 +1,27 @@
 class GoldeneyeTracert < Formula
   desc "Traceroute visualized as a GoldenEye satellite uplink terminal"
   homepage "https://github.com/LarssonOskar/goldeneye-tracert"
-  version "0.8.2"
+  version "0.8.3"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/LarssonOskar/goldeneye-tracert/releases/download/v0.8.2/goldeneye-tracert-0.8.2-macos-arm64.tar.gz"
-    sha256 "f9cc398754bacc7a08cfff55747b73c647ea88b5bea8ed03b1e0cef275396787"
+    url "https://github.com/LarssonOskar/goldeneye-tracert/releases/download/v0.8.3/goldeneye-tracert-0.8.3-macos-arm64.tar.gz"
+    sha256 "6ddf0971a94b961bd1ba1033e234b825ebea721cbc53e6d7446918b16f095bd4"
   end
 
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/LarssonOskar/goldeneye-tracert/releases/download/v0.8.2/goldeneye-tracert-0.8.2-macos-x64.tar.gz"
-    sha256 "d61fc2113997fe76151d99d9e11444edb34ec2b186954f66dff32d0d86367808"
+    url "https://github.com/LarssonOskar/goldeneye-tracert/releases/download/v0.8.3/goldeneye-tracert-0.8.3-macos-x64.tar.gz"
+    sha256 "d97e8869625bdb201b2009b82b2029c150a8579e7ab5232aa9fabe5ab1b17c58"
   end
 
   if OS.linux? && Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-    url "https://github.com/LarssonOskar/goldeneye-tracert/releases/download/v0.8.2/goldeneye-tracert-0.8.2-linux-x64.tar.gz"
-    sha256 "5f0d9267ebe8ad4cd91f84fc3d9d68d3ea8863d2077aefa3bea414056bd1d832"
+    url "https://github.com/LarssonOskar/goldeneye-tracert/releases/download/v0.8.3/goldeneye-tracert-0.8.3-linux-x64.tar.gz"
+    sha256 "3be574287ef625c02da8401ecf6aaf6fadbc48aace944d66f58b25627336dfca"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/LarssonOskar/goldeneye-tracert/releases/download/v0.8.2/goldeneye-tracert-0.8.2-linux-arm64.tar.gz"
-    sha256 "9f0010091999fd466c052bbe77bf2bb679eb9859ba0c83862130d5c0a15444ce"
+    url "https://github.com/LarssonOskar/goldeneye-tracert/releases/download/v0.8.3/goldeneye-tracert-0.8.3-linux-arm64.tar.gz"
+    sha256 "3adb042557f92ec6c7df9c0fe510dcec0a86a77bae5385c3402d5b4f44086eab"
   end
 
   def install
